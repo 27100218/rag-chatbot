@@ -1,0 +1,25 @@
+# --- Secrets (NEVER commit these) ---
+.streamlit/secrets.toml
+.env
+*.key
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# --- Local vector store / Chroma ---
+.chroma/
+chroma/
+*.sqlite3
+
+# --- OS / editor ---
+.DS_Store
+.idea/
+.vscode/
+
+# --- Test docs / scratch (don't redistribute course material) ---
+*.pdf
